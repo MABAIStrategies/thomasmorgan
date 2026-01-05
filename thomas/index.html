@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Thomas Morgan | The Digital Gravity Portfolio</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --accent: #3b82f6;
+            --accent-glow: rgba(59, 130, 246, 0.3);
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #050505;
+            color: #ffffff;
+        }
+        .serif { font-family: 'Playfair Display', serif; }
+        
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.15) 0%, transparent 70%);
+        }
+
+        /* --- Image Focus Utilities UPDATED --- */
+        
+        /* Headshot: Contain to show full image */
+        .img-focus-formal { object-fit: contain; object-position: center bottom; }
+        
+        /* Outdoor: UPDATED to Contain so the full image fits inside the square */
+        .img-focus-outdoor { object-fit: contain; object-position: center; }
+        
+        /* Others remain cover for best layout fit */
+        .img-focus-meeting { object-fit: cover; object-position: center; }
+        .img-focus-laptop { object-fit: cover; object-position: center; }
+        .img-focus-present { object-fit: cover; object-position: center; }
+
+        .text-glow {
+            text-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+        }
+
+        @keyframes scanline {
+            0% { transform: translateY(-100%); }
+            100% { transform: translateY(100%); }
+        }
+        .scanline::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, transparent, rgba(59, 130, 246, 0.1), transparent);
+            animation: scanline 4s linear infinite;
+            pointer-events: none;
+        }
+
+        .hover-lift {
+            transition: all 0.4s cubic-bezier(0.2, 0, 0, 1);
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            border-color: var(--accent);
+            box-shadow: 0 20px 40px -15px var(--accent-glow);
+        }
+    </style>
+</head>
+<body class="selection:bg-blue-500 selection:text-white">
+
+    <nav class="fixed top-0 w-full z-[100] px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center glass-panel px-6 py-3 border-white/10">
+            <div class="flex items-center gap-3">
+                <img src="OfficialCompanyLogo.jpg" alt="MAB AI Strategies LLC" class="h-8 w-auto rounded shadow-lg bg-white/10">
+                <span class="text-xs font-black tracking-widest text-blue-500 uppercase hidden sm:block">Maxx Synthesis Protocol</span>
+            </div>
+            <div class="flex gap-8 items-center">
+                <a href="#dossier" class="text-sm font-semibold text-white/70 hover:text-white transition-colors">Dossier</a>
+                <a href="#intel" class="text-sm font-semibold text-white/70 hover:text-white transition-colors">GIS Intel</a>
+                <a href="#contact" class="px-6 py-2 bg-blue-600 hover:bg-blue-500 rounded-full text-sm font-bold transition-all shadow-lg shadow-blue-900/20">Secure Link</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center pt-32 pb-20 px-6 hero-gradient overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="z-10 order-2 lg:order-1">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-[10px] font-black uppercase tracking-[0.2em] mb-6">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                    </span>
+                    Live Communications Feed
+                </div>
+                <h1 class="serif text-7xl md:text-9xl font-black mb-8 leading-tight">
+                    Thomas <br>
+                    <span class="text-blue-500 text-glow">Morgan.</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-white/60 font-light leading-relaxed mb-10 max-w-xl">
+                    Strategic storyteller. Crisis comms architect. Multi-platform journalist. 
+                    <span class="text-white font-medium italic block mt-2">Engineering digital gravity through visual truth.</span>
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <div class="glass-panel px-6 py-4 flex items-center gap-4 hover-lift">
+                        <div class="text-3xl font-black text-blue-500">2025</div>
+                        <div class="text-[10px] font-bold uppercase tracking-widest text-white/50">STAR Award <br>Investigative Reporting</div>
+                    </div>
+                    <div class="glass-panel px-6 py-4 flex items-center gap-4 hover-lift">
+                        <div class="text-3xl font-black text-blue-500">GIS</div>
+                        <div class="text-[10px] font-bold uppercase tracking-widest text-white/50">Cert. Pending <br>Utah State Univ.</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative order-1 lg:order-2 group">
+                <div class="absolute -inset-4 bg-blue-500/20 blur-3xl rounded-full opacity-50 group-hover:opacity-80 transition-opacity"></div>
+                <div class="relative w-full aspect-[4/5] md:aspect-[3/4] glass-panel p-2 overflow-hidden scanline bg-zinc-900 flex items-end">
+                    <img 
+                        src="headshot.png" 
+                        alt="Thomas Morgan Headshot" 
+                        class="w-full h-full img-focus-formal rounded-2xl"
+                    >
+                    <div class="absolute bottom-6 left-6 right-6 glass-panel p-4 border-white/10 flex justify-between items-center z-20">
+                        <div>
+                            <div class="text-xs font-black uppercase text-blue-400 tracking-widest">Profile: Verified</div>
+                            <div class="text-sm font-bold">Columbia, SC • WIS News 10</div>
+                        </div>
+                        <i data-lucide="shield-check" class="text-blue-500"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dossier" class="py-24 px-6 bg-zinc-950/50">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row gap-12 items-center mb-24">
+                <div class="w-full md:w-1/3 aspect-square glass-panel p-2 overflow-hidden hover-lift bg-zinc-900">
+                    <img 
+                        src="outdoorprofessional.jpg" 
+                        alt="Thomas Professional Outdoor" 
+                        class="w-full h-full img-focus-outdoor rounded-2xl"
+                    >
+                </div>
+                <div class="flex-1">
+                    <h2 class="serif text-5xl font-bold mb-6">Mastering the <span class="text-blue-500">Crisis Narrative.</span></h2>
+                    <p class="text-lg text-white/60 mb-8 leading-relaxed">
+                        From statewide emergency responses to multi-agency messaging in severe weather, I synthesize complex data into clear, actionable stories. My background in film and video production at UWG ensures that every message isn't just heard—it's felt.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="p-4 border-l-2 border-blue-500 bg-white/5">
+                            <div class="text-xs font-black text-blue-400 uppercase tracking-widest mb-1">Impact</div>
+                            <div class="text-sm font-bold">Statewide Crisis Comms</div>
+                        </div>
+                        <div class="p-4 border-l-2 border-blue-500 bg-white/5">
+                            <div class="text-xs font-black text-blue-400 uppercase tracking-widest mb-1">Authority</div>
+                            <div class="text-sm font-bold">FAA Part 107 Pilot</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                <div class="md:col-span-8 glass-panel p-10 hover-lift relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-blue-600/10 blur-[100px] rounded-full -translate-y-1/2 translate-x-1/2"></div>
+                    <div class="flex justify-between items-start mb-8">
+                        <div>
+                            <span class="text-[10px] font-black uppercase text-blue-500 tracking-[0.3em]">Current Post</span>
+                            <h3 class="text-3xl font-bold mt-2">WIS News Channel 10</h3>
+                            <p class="text-white/40 text-sm italic">Columbia, SC • 2022 - Present</p>
+                        </div>
+                        <i data-lucide="mic" class="text-blue-500 w-10 h-10 opacity-50"></i>
+                    </div>
+                    <p class="text-white/60 leading-relaxed mb-8">
+                        Leading statewide communications initiatives for public safety, transportation updates, and emergency response. Bridging the gap between state agencies and diverse audiences through multimedia storytelling and investigative journalism.
+                    </p>
+                    <div class="flex gap-4">
+                        <div class="px-4 py-2 bg-white/5 rounded-full text-[10px] font-bold uppercase border border-white/10">Multimedia Journalism</div>
+                        <div class="px-4 py-2 bg-white/5 rounded-full text-[10px] font-bold uppercase border border-white/10">Public Info Coordination</div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-4 glass-panel p-2 overflow-hidden hover-lift group bg-zinc-900">
+                    <img 
+                        src="meetingcollaboration.jpg" 
+                        alt="Thomas in a meeting" 
+                        class="w-full h-full img-focus-meeting rounded-2xl grayscale group-hover:grayscale-0 transition-all duration-700"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-6 flex flex-col justify-end opacity-0 group-hover:opacity-100 transition-opacity">
+                        <div class="text-xs font-black text-blue-400 uppercase mb-1">Collaboration</div>
+                        <div class="text-lg font-bold">Cross-Agency Messaging</div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-4 glass-panel p-10 hover-lift">
+                    <i data-lucide="shield-alert" class="text-red-500 mb-6 w-10 h-10"></i>
+                    <h3 class="text-xl font-bold mb-4 italic">Crisis Management</h3>
+                    <p class="text-sm text-white/50 leading-relaxed">
+                        Managed real-time crisis messaging during severe weather events for WRDW News 12, ensuring public trust and clarity under pressure.
+                    </p>
+                </div>
+
+                <div class="md:col-span-4 glass-panel p-2 overflow-hidden hover-lift group bg-zinc-900">
+                    <img 
+                        src="laptopworkflow.jpg" 
+                        alt="Thomas with laptop" 
+                        class="w-full h-full img-focus-laptop rounded-2xl"
+                    >
+                    <div class="absolute bottom-4 left-4 right-4 glass-panel p-4 text-center">
+                        <div class="text-xs font-black text-blue-500 uppercase">Workflow Optimization</div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-4 glass-panel p-10 hover-lift bg-blue-600/5 border-blue-500/20">
+                    <i data-lucide="award" class="text-blue-500 mb-6 w-12 h-12"></i>
+                    <h3 class="text-2xl font-black mb-2 italic">STAR & Merit Awards</h3>
+                    <p class="text-sm text-white/60 mb-6">Investigative reporting of the year for "How Was This Missed?" and "Secret Attorney Fees".</p>
+                    <div class="text-[10px] font-bold text-blue-400 uppercase tracking-widest">SC Broadcasters Assoc.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="intel" class="py-24 px-6 overflow-hidden">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+            <div class="flex-1 order-2 lg:order-1 relative group">
+                <div class="absolute -inset-10 bg-blue-500/10 blur-[100px] rounded-full animate-pulse"></div>
+                <div class="relative glass-panel p-2 overflow-hidden scanline aspect-video hover-lift bg-zinc-900">
+                     <img 
+                        src="presentationgis.jpg" 
+                        alt="Thomas presenting" 
+                        class="w-full h-full img-focus-present rounded-2xl"
+                    >
+                </div>
+            </div>
+            <div class="flex-1 order-1 lg:order-2">
+                <div class="inline-block px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-[10px] font-black uppercase tracking-widest mb-6">Technical Synthesis</div>
+                <h2 class="serif text-5xl font-bold mb-8">The Future is <span class="text-blue-500">Spatial.</span></h2>
+                <p class="text-lg text-white/50 mb-10 leading-relaxed">
+                    Currently broadening technical expertise through a <span class="text-white font-bold">GIS Certificate at Utah State University</span>. Integrating geographic intelligence with storytelling to provide a superior, data-driven perspective on public safety and community infrastructure.
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-center gap-4 p-4 glass-panel hover:bg-white/10 transition-colors border-white/5">
+                        <div class="w-10 h-10 rounded-full bg-blue-500/10 flex items-center justify-center">
+                            <i data-lucide="map" class="w-5 h-5 text-blue-500"></i>
+                        </div>
+                        <span class="font-bold text-sm tracking-wide">Mapping Public Safety Trends</span>
+                    </div>
+                    <div class="flex items-center gap-4 p-4 glass-panel hover:bg-white/10 transition-colors border-white/5">
+                        <div class="w-10 h-10 rounded-full bg-blue-500/10 flex items-center justify-center">
+                            <i data-lucide="layers" class="w-5 h-5 text-blue-500"></i>
+                        </div>
+                        <span class="font-bold text-sm tracking-wide">Cross-Agency Spatial Coordination</span>
+                    </div>
+                    <div class="flex items-center gap-4 p-4 glass-panel hover:bg-white/10 transition-colors border-white/5">
+                        <div class="w-10 h-10 rounded-full bg-blue-500/10 flex items-center justify-center">
+                            <i data-lucide="plane" class="w-5 h-5 text-blue-500"></i>
+                        </div>
+                        <span class="font-bold text-sm tracking-wide">Part 107 Drone Intelligence</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 px-6">
+        <div class="max-w-4xl mx-auto text-center glass-panel p-16 md:p-24 relative overflow-hidden border-blue-500/10">
+            <div class="absolute -top-32 -left-32 w-64 h-64 bg-blue-500/10 blur-[100px] rounded-full"></div>
+            <h2 class="serif text-5xl md:text-7xl font-bold mb-8 italic">Let's Define the <span class="text-blue-500">Future.</span></h2>
+            <p class="text-xl text-white/40 mb-12">Available for high-stakes communications consulting and technical storytelling.</p>
+            
+            <div class="flex flex-col md:flex-row gap-6 justify-center items-center mb-16">
+                <a href="mailto:Thomascmorgan00@gmail.com" class="w-full md:w-auto px-8 py-5 bg-blue-600 hover:bg-blue-500 rounded-2xl font-bold flex items-center justify-center gap-3 transition-all">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                    Connect via Email
+                </a>
+                <a href="tel:7063185239" class="w-full md:w-auto px-8 py-5 glass-panel hover:bg-white/10 rounded-2xl font-bold flex items-center justify-center gap-3 transition-all">
+                    <i data-lucide="phone" class="w-5 h-5"></i>
+                    (706) 318-5239
+                </a>
+            </div>
+
+            <div class="flex justify-center gap-8 text-white/30">
+                <a href="#" class="hover:text-blue-500 transition-colors"><i data-lucide="linkedin"></i></a>
+                <a href="#" class="hover:text-blue-500 transition-colors"><i data-lucide="twitter"></i></a>
+                <a href="#" class="hover:text-blue-500 transition-colors"><i data-lucide="globe"></i></a>
+            </div>
+        </div>
+        
+        <div class="mt-24 flex flex-col items-center gap-6 opacity-30">
+            <img src="OfficialCompanyLogo.jpg" alt="MAB AI Strategies LLC" class="h-10 grayscale bg-white/10 rounded-lg">
+            <p class="text-[10px] font-black uppercase tracking-[0.5em]">© 2025 MAB AI Strategies LLC • Global Innovation Winner</p>
+        </div>
+    </section>
+
+    <button onclick="downloadSource()" class="fixed bottom-8 right-8 z-[200] px-8 py-4 bg-white text-black font-black text-xs uppercase tracking-widest rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all flex items-center gap-3 border-4 border-black group">
+        <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+        </span>
+        Export Code File
+        <i data-lucide="external-link" class="w-4 h-4 group-hover:rotate-12 transition-transform"></i>
+    </button>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Download Functionality
+        function downloadSource() {
+            const htmlContent = document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Thomas_Morgan_Dossier_2025.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>
